@@ -1,0 +1,112 @@
+/* Reset and base styles */
+@import url('https://fonts.googleapis.com/css2?family=Bad+Script&family=Baloo+Bhaijaan+2:wght@400..800&family=Caveat:wght@400..700&family=Commissioner:wght@100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playwrite+IN:wght@100..400&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Montserrat", sans-serif;
+}
+
+body {
+  background-color: #000;
+  color: #fff;
+}
+
+/* Container */
+.bg-container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* Subject input section */
+.subjects-marks {
+  height: 65vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  margin: 10px;
+  border: 1px solid aqua;
+  /* background-color: #0e0d0d; */
+}
+
+.subjects {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  color: #ddd;
+  font-size: 1rem;
+}
+
+/* Input field */
+input[type="text"] {
+  text-align: center;
+  border: 1px solid #333;
+  padding: 10px;
+  border-radius: 8px;
+  width: 70px;
+  background-color: #111;
+  color: #0ff;
+  outline: none;
+  transition: 0.3s ease;
+}
+
+input[type="number"]:focus {
+  border-color: #0ff;
+  box-shadow: 0 0 5px #0ff;
+}
+
+/* Button */
+button {
+  padding: 10px 15px;
+  color: white;
+  border: none;
+  background: rgb(27, 181, 208);
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  background: rgb(15, 150, 180);
+  transform: scale(1.05);
+}
+
+/* Result section */
+.result {
+  height: 25vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  padding: 10px;
+}
+
+.total {
+  width: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px;
+  border-radius: 8px;
+  background-color: #111;
+  box-shadow: 0 0 15px 2px rgba(0, 255, 255, 0.15);
+}
+
+span {
+  font-weight: bolder;
+  font-size: 20px;
+  margin-left: 10px;
+  color: aqua;
+}
+
+.lower{
+  padding: 10px;
+  border: 1px solid aqua;
+  border-radius: 5px;
+}
